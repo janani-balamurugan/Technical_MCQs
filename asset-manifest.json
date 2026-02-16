@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Technical_MCQs/static/css/main.87e06c39.css",
+    "main.js": "/Technical_MCQs/static/js/main.b731f268.js",
+    "static/js/453.8aa32b3c.chunk.js": "/Technical_MCQs/static/js/453.8aa32b3c.chunk.js",
+    "index.html": "/Technical_MCQs/index.html",
+    "main.87e06c39.css.map": "/Technical_MCQs/static/css/main.87e06c39.css.map",
+    "main.b731f268.js.map": "/Technical_MCQs/static/js/main.b731f268.js.map",
+    "453.8aa32b3c.chunk.js.map": "/Technical_MCQs/static/js/453.8aa32b3c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87e06c39.css",
+    "static/js/main.b731f268.js"
+  ]
+}
